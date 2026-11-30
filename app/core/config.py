@@ -7,6 +7,8 @@ class Settings(BaseSettings):
     algorithm: str = "HS256"
     access_token_minutes: int = 720
     database_url: str = "sqlite:///./moletto.db"
+    host: str = "127.0.0.1"
+    port: int = 9894
     admin_email: str = "admin@moletto.cl"
     admin_password: str = "moletto123"
     admin_name: str = "Administración Moletto"

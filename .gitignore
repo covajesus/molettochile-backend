@@ -3,5 +3,11 @@ __pycache__/
 .venv/
 venv/
 .env
+.env.local
+.env.*.local
 *.db
 moletto.db
+*.pem
+*.key
+credentials.json
+secrets/

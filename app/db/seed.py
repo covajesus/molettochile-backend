@@ -13,23 +13,25 @@ CATALOG_FILE = SEED_DIR / "catalog.json"
 SETTINGS_FILE = SEED_DIR / "settings.json"
 
 
-def seed_settings(session: Session) -> None:
-    """Inserta términos/privacidad si faltan (no sobrescribe ediciones existentes)."""
+def seed_settings(session: Session, *, upsert: bool = False) -> None:
+    """Inserta términos/privacidad. Con upsert=True actualiza el contenido legal."""
     if not SETTINGS_FILE.exists():
         return
     payload = json.loads(SETTINGS_FILE.read_text(encoding="utf-8"))
     changed = False
     for key, item in payload.items():
-        if session.get(Setting, key):
-            continue
-        session.add(
-            Setting(
-                key=key,
-                title=item.get("title") or "",
-                lede=item.get("lede") or "",
-                value=json.dumps(item.get("sections") or [], ensure_ascii=False),
-            )
-        )
+        row = session.get(Setting, key)
+        title = item.get("title") or ""
+        lede = item.get("lede") or ""
+        value = json.dumps(item.get("sections") or [], ensure_ascii=False)
+        if row:
+            if not upsert:
+                continue
+            row.title = title
+            row.lede = lede
+            row.value = value
+        else:
+            session.add(Setting(key=key, title=title, lede=lede, value=value))
         changed = True
     if changed:
         session.commit()
