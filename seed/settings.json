@@ -90,5 +90,120 @@
         ]
       }
     ]
+  },
+  "shipping": {
+    "title": "Política de Despachos y Entregas",
+    "lede": "Condiciones de envío, cobertura, plazos y retiro | moletto.cl",
+    "sections": [
+      {
+        "title": "1. Cobertura de Envíos",
+        "paragraphs": [
+          "Moletto realiza despachos a domicilio a todo el territorio continental de Chile a través de operadores logísticos certificados. Quedan excluidas de cobertura directa o despacho gratuito las zonas extremas y territorios insulares de difícil acceso (como Isla de Pascua, Archipiélago Juan Fernández y Antártica Chilena), lo cual será informado claramente en el carrito antes de efectuar el pago."
+        ]
+      },
+      {
+        "title": "2. Plazos Estimados de Entrega y Modalidades",
+        "paragraphs": [
+          "Los plazos de entrega se cuentan en días hábiles (lunes a viernes, excluyendo festivos) desde la confirmación del pago:",
+          "Despacho a domicilio Región Metropolitana: [2 a 3] días hábiles.",
+          "Despacho a domicilio Regiones: [3 a 5] días hábiles (pudiendo extenderse hasta [7] días hábiles en zonas extremas del norte o sur).",
+          "Retiro en tienda / puntos habilitados (si aplica): [2 a 5] días hábiles según disponibilidad de sucursal.",
+          "Nota: Durante eventos masivos de comercio electrónico (CyberDay, Black Friday, Navidad o campañas especiales), los tiempos de entrega pueden experimentar demoras adicionales, las cuales serán informadas previamente en el proceso de compra."
+        ]
+      },
+      {
+        "title": "3. Costos de Despacho y Envío Gratis",
+        "paragraphs": [
+          "El valor del despacho se calcula automáticamente en el checkout según la comuna de destino y el peso/volumen del pedido, informándose antes del pago. En caso de existir campañas de 'Despacho Gratis' por compras sobre un monto determinado, este beneficio aplicará exclusivamente dentro de Chile continental y bajo las condiciones vigentes de la promoción."
+        ]
+      },
+      {
+        "title": "4. Seguimiento y Recepción del Pedido",
+        "paragraphs": [
+          "Seguimiento en línea: Una vez que tu pedido sea despachado desde nuestra bodega, recibirás un correo electrónico con el número de seguimiento (tracking) para revisar el estado de tu envío.",
+          "Responsabilidad de datos: Es responsabilidad exclusiva del cliente ingresar correctamente la dirección, numeración, departamento/oficina, comuna y teléfono de contacto.",
+          "Intentos de entrega: El operador logístico realizará hasta [2] intentos de entrega en el domicilio indicado. Si no es posible concretar la entrega por ausencia o error en la dirección, el paquete retornará a nuestra bodega y Servicio al Cliente te contactará para coordinar un nuevo envío (sujeto a pago de nuevo despacho) o la anulación y reembolso del valor de los productos."
+        ]
+      }
+    ]
+  },
+  "returns": {
+    "title": "Política de Cambios, Devoluciones y Garantía Legal",
+    "lede": "Homologada según Ley N° 19.496 y Reglamento sobre Exclusiones al Derecho a Retracto",
+    "sections": [
+      {
+        "title": "1. Derecho a Retracto en Compras Online (10 días corridos)",
+        "paragraphs": [
+          "En conformidad con el artículo 3° bis de la Ley N° 19.496, puedes arrepentirte de tu compra realizada en www.moletto.cl dentro de los 10 días corridos siguientes a la recepción del pedido, sin necesidad de expresar causa, sujeto a las siguientes condiciones:",
+          "Condiciones del producto: La prenda debe devolverse sin uso, sin lavado, sin manchas ni olores, con todas sus etiquetas originales adheridas y en su empaque original intacto, acompañada de la boleta o factura.",
+          "Exclusión por higiene y uso personal: De acuerdo con el Reglamento sobre Exclusiones al Derecho a Retracto, NO procederá el retracto ni devolución respecto de prendas de uso personal o higiene selladas —tales como ropa interior (calzones, bóxer, slips, colaless, bikinis, sostenes/petos íntimos), pantys, medias y calcetines— cuando sus sellos de seguridad, cintas protectoras o empaques originales hayan sido abiertos, rotos o retirados tras la entrega.",
+          "Reembolso: Una vez recibido y validado el estado del producto en bodega, Moletto devolverá el 100% de lo pagado (incluyendo el despacho original estándar) mediante transferencia bancaria o reversa al mismo medio de pago dentro de un plazo máximo de 15 días hábiles. El costo de envío para retornar el producto a bodega es de cargo del cliente."
+        ]
+      },
+      {
+        "title": "2. Cambio Voluntario Moletto (30 días corridos)",
+        "paragraphs": [
+          "Adicionalmente al derecho legal, Moletto te ofrece 30 días corridos desde la recepción de tu pedido (o desde la fecha de compra en tiendas físicas, si aplica) para cambiar talla o color de prendas habilitadas (como camisetas, pijamas o packs cerrados), sujeto a disponibilidad de stock. El producto debe estar sin uso, con sus etiquetas y empaque original en perfecto estado, presentando la boleta o ticket de cambio. Se excluyen prendas de ropa interior, pantys y calcetines cuyo empaque o sello haya sido abierto."
+        ]
+      },
+      {
+        "title": "3. Garantía Legal (6 meses)",
+        "paragraphs": [
+          "De acuerdo con los artículos 19, 20 y 21 de la Ley N° 19.496, si un producto presenta fallas de fabricación, defectos de costuras, elásticos o materialidad dentro de los 6 meses siguientes a su recepción, tienes derecho a elegir libremente entre:",
+          "1. Reparación gratuita del producto;",
+          "2. Cambio o reposición por un producto nuevo de iguales características; o",
+          "3. Devolución íntegra del monto pagado.",
+          "La garantía legal no cubre el desgaste natural por uso ni daños provocados por un lavado o secado inadecuado distinto al indicado en la etiqueta. Ante una falla de fábrica comprobada, Moletto cubrirá todos los costos de retiro y despacho."
+        ]
+      },
+      {
+        "title": "4. Paso a Paso para Solicitar un Cambio, Retracto o Garantía",
+        "paragraphs": [
+          "Paso 1 (Contacto): Escríbenos a [servicioalcliente@moletto.cl] o al WhatsApp [+56 9 XXXX XXXX] indicando tu número de pedido, motivo de la solicitud y adjuntando tu boleta (y fotografías en caso de falla).",
+          "Paso 2 (Validación): Nuestro equipo de Postventa te responderá en un máximo de 48 horas hábiles con las instrucciones y dirección de envío hacia bodega.",
+          "Paso 3 (Resolución): Una vez recepcionado y revisado el paquete en bodega, procesaremos tu cambio o reembolso vía transferencia bancaria dentro de los plazos informados."
+        ]
+      }
+    ]
+  },
+  "promotions": {
+    "title": "Bases Legales de Promociones y Campañas Comerciales",
+    "lede": "Plantilla marco homologada según Ley N° 19.496 (Art. 35 y 36) para moletto.cl",
+    "sections": [
+      {
+        "title": "1. Organizador y Alcance",
+        "paragraphs": [
+          "Las presentes Bases Legales regulan las promociones, descuentos, cupones y campañas comerciales ofrecidas por [Razón Social de la Empresa] ('Moletto'), RUT [XX.XXX.XXX-X], exclusivamente para compras realizadas a través de www.moletto.cl dentro del territorio continental de Chile, salvo que en una campaña específica se indique la inclusión de tiendas físicas."
+        ]
+      },
+      {
+        "title": "2. Vigencia y Stock Disponible",
+        "paragraphs": [
+          "Plazo de duración: Cada campaña o código promocional tendrá una fecha y hora de inicio y término claramente informada en la pieza gráfica, banner o correo respectivo.",
+          "Limitación de stock: Todas las promociones son válidas hasta la fecha de término indicada o hasta agotar el stock asignado a la campaña (lo que ocurra primero). Una vez agotado el stock promocional, el producto volverá a su precio normal de referencia.",
+          "Precios anteriores: En cumplimiento de la Ley N° 19.496, cuando se informe un porcentaje de descuento, este se calculará sobre el precio efectivamente cobrado por Moletto durante los 30 días anteriores al inicio de la oferta."
+        ]
+      },
+      {
+        "title": "3. Condiciones de Uso de Cupones y Descuentos",
+        "paragraphs": [
+          "Aplicación: Los códigos promocionales deben ingresarse en el campo habilitado durante el proceso de checkout antes de finalizar el pago. No es posible aplicar descuentos de forma retroactiva a compras ya confirmadas.",
+          "No acumulables: Salvo indicación expresa en contrario, los cupones y descuentos no son acumulables entre sí, ni aplican sobre productos en liquidación, packs con precio rebajado o costos de despacho.",
+          "Un solo uso: Cada código de descuento puede utilizarse una sola vez por compra (un cupón por pedido) y no es canjeable por dinero en efectivo."
+        ]
+      },
+      {
+        "title": "4. Promociones de Regalo por Compra o '2x1 / 3x2'",
+        "paragraphs": [
+          "En campañas que incluyan la entrega gratuita o rebajada de un producto por la compra de otro, el artículo promocional se despachará en el mismo envío del pedido principal. En caso de ejercer el Derecho a Retracto o solicitar la devolución del dinero por el pedido completo, el cliente deberá restituir también el producto entregado gratuitamente en perfecto estado y sin uso."
+        ]
+      },
+      {
+        "title": "5. Cambios, Devoluciones y Garantía en Productos en Oferta",
+        "paragraphs": [
+          "Los productos adquiridos con descuento mantienen íntegramente su Garantía Legal de 6 meses por fallas de fabricación. En caso de solicitar un cambio voluntario de talla o color (sujeto a disponibilidad de stock y exclusiones de higiene en ropa interior, pantys y calcetines abiertos), se respetará el valor efectivamente pagado en la boleta. Si el cliente desea cambiarlo por un producto distinto fuera de promoción, deberá pagar la diferencia de precio vigente."
+        ]
+      }
+    ]
   }
 }
