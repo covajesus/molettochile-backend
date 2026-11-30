@@ -1,0 +1,1 @@
+"""Moletto FastAPI application package."""

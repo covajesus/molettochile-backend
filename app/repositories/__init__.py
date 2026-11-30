@@ -1,0 +1,1 @@
+"""Repository pattern: persistence only."""

@@ -1,0 +1,1353 @@
+{
+  "audiences": [
+    {
+      "slug": "mujer",
+      "name": "Mujer",
+      "line": "Calcetines, pantys, calzas y interior con corte limpio.",
+      "image": "/products/p-walk.jpg",
+      "position": "center",
+      "groups": [
+        {
+          "name": "Calcetines",
+          "types": [
+            "Cortos",
+            "Largos",
+            "Alpinos",
+            "Ski"
+          ]
+        },
+        {
+          "name": "Pantys",
+          "types": [
+            "Esenciales",
+            "Diseño",
+            "Control"
+          ]
+        },
+        {
+          "name": "Tops",
+          "types": [
+            "Poleras",
+            "Bodys",
+            "Petos"
+          ]
+        },
+        {
+          "name": "Calzas",
+          "types": [
+            "Esenciales",
+            "Deportivas"
+          ]
+        },
+        {
+          "name": "Interior",
+          "types": [
+            "Calzones",
+            "Pijamas"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hombre",
+      "name": "Hombre",
+      "line": "Calcetines, bóxer y camisetas para el día completo.",
+      "image": "/products/p-tee.jpg",
+      "position": "center 20%",
+      "groups": [
+        {
+          "name": "Calcetines",
+          "types": [
+            "Cortos",
+            "Largos",
+            "Deportivos",
+            "Alpinos"
+          ]
+        },
+        {
+          "name": "Interior",
+          "types": [
+            "Bóxer",
+            "Calzoncillo largo",
+            "Slip"
+          ]
+        },
+        {
+          "name": "Poleras",
+          "types": [
+            "Básicas",
+            "Polo"
+          ]
+        },
+        {
+          "name": "Deportivo",
+          "types": [
+            "Poleras",
+            "Shorts"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "infantil",
+      "name": "Infantil",
+      "line": "Escolares, bebés y básicos que aguantan la semana.",
+      "image": "/products/col-infantil.jpg",
+      "position": "center 30%",
+      "groups": [
+        {
+          "name": "Niñas",
+          "types": [
+            "Calcetines",
+            "Calzas",
+            "Camisetas"
+          ]
+        },
+        {
+          "name": "Niños",
+          "types": [
+            "Calcetines",
+            "Bóxer",
+            "Camisetas",
+            "Pijamas"
+          ]
+        },
+        {
+          "name": "Bebés",
+          "types": [
+            "Bodys",
+            "Calcetines"
+          ]
+        },
+        {
+          "name": "Escolar",
+          "types": [
+            "Calcetas",
+            "Ballerinas"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "slug": "esencial",
+      "name": "Esencial",
+      "line": "El punto de partida. Negro, blanco y nude."
+    },
+    {
+      "slug": "termica",
+      "name": "Térmica",
+      "line": "Calcetines térmicos para el frío. Caña alta, sin abrigo de más."
+    },
+    {
+      "slug": "deportiva",
+      "name": "Deportiva",
+      "line": "Secado rápido y corte que acompaña el movimiento."
+    },
+    {
+      "slug": "escolar",
+      "name": "Escolar",
+      "line": "Calcetas y ballerinas listas para la semana."
+    }
+  ],
+  "products": [
+    {
+      "id": "mu-16",
+      "slug": "calcetin-ski-mujer",
+      "name": "Calcetín ski",
+      "audience": "mujer",
+      "group": "Calcetines",
+      "type": "Ski",
+      "kind": "sock",
+      "line": "termica",
+      "price": 8990,
+      "compareAt": 11990,
+      "lead": true,
+      "featured": false,
+      "colors": [
+        "Cumbre rosa",
+        "Nieve lima",
+        "Noche violeta"
+      ],
+      "sizes": [
+        "35-41"
+      ],
+      "image": "/products/ski-rosa-h.jpg",
+      "photos": {
+        "Cumbre rosa": "/products/ski-rosa-h.jpg",
+        "Nieve lima": "/products/ski-lima-h.jpg",
+        "Noche violeta": "/products/ski-violeta-h.jpg"
+      },
+      "composition": "Lana y acrílico",
+      "description": "Caña alta de ski, talla única, con talón reforzado y tejido térmico.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "in-12",
+      "slug": "pijama-nino-zorro",
+      "name": "Pijama zorro",
+      "audience": "infantil",
+      "group": "Niños",
+      "type": "Pijamas",
+      "kind": "pajama",
+      "line": "esencial",
+      "price": 12990,
+      "compareAt": 16990,
+      "lead": true,
+      "featured": false,
+      "colors": [
+        "Zorro"
+      ],
+      "sizes": [
+        "2"
+      ],
+      "image": "/products/pijama-nino-zorro-h.jpg",
+      "photos": null,
+      "composition": "100% algodón",
+      "description": "Conjunto corto con zorros, pajaritos y casitas. Algodón suave para dormir.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "in-13",
+      "slug": "pijama-nino-tren",
+      "name": "Pijama tren",
+      "audience": "infantil",
+      "group": "Niños",
+      "type": "Pijamas",
+      "kind": "pajama",
+      "line": "esencial",
+      "price": 14990,
+      "compareAt": 18990,
+      "lead": true,
+      "featured": false,
+      "colors": [
+        "Trenes"
+      ],
+      "sizes": [
+        "2"
+      ],
+      "image": "/products/pijama-nino-tren-h.jpg",
+      "photos": null,
+      "composition": "100% algodón",
+      "description": "Conjunto largo con trenes y pinos, puños rojos y algodón suave.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "ho-11",
+      "slug": "calcetin-diversidad",
+      "name": "Calcetín diversidad",
+      "audience": "hombre",
+      "group": "Calcetines",
+      "type": "Alpinos",
+      "kind": "sock",
+      "line": "termica",
+      "price": 7990,
+      "compareAt": 9990,
+      "lead": true,
+      "featured": false,
+      "colors": [
+        "Arcoíris negro",
+        "Prisma gris",
+        "Aurora azul",
+        "Bosque libre",
+        "Tierra orgullo",
+        "Nube clara"
+      ],
+      "sizes": [
+        "39-45"
+      ],
+      "image": "/products/diversidad-arcoiris-h.jpg",
+      "photos": {
+        "Arcoíris negro": "/products/diversidad-arcoiris-h.jpg",
+        "Prisma gris": "/products/diversidad-prisma-h.jpg",
+        "Aurora azul": "/products/diversidad-aurora-h.jpg",
+        "Bosque libre": "/products/diversidad-bosque-h.jpg",
+        "Tierra orgullo": "/products/diversidad-tierra-h.jpg",
+        "Nube clara": "/products/diversidad-nube-h.jpg"
+      },
+      "composition": "Tejido térmico de media caña",
+      "description": "Media caña de montaña, con elástico suave y talón reforzado.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "in-11",
+      "slug": "pijama-nino",
+      "name": "Pijama niño",
+      "audience": "infantil",
+      "group": "Niños",
+      "type": "Pijamas",
+      "kind": "pajama",
+      "line": "esencial",
+      "price": 14990,
+      "compareAt": 18990,
+      "lead": true,
+      "featured": false,
+      "colors": [
+        "Aviones"
+      ],
+      "sizes": [
+        "2"
+      ],
+      "image": "/products/pijama-nino-aviones-h.jpg",
+      "photos": null,
+      "composition": "100% algodón",
+      "description": "Conjunto de dos piezas con estampado de aviones, puños azules y algodón suave.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "mu-02",
+      "slug": "calcetin-corto-mujer",
+      "name": "Calcetín corto",
+      "audience": "mujer",
+      "group": "Calcetines",
+      "type": "Cortos",
+      "kind": "ankle",
+      "line": "esencial",
+      "price": 4490,
+      "compareAt": 5990,
+      "lead": true,
+      "featured": false,
+      "colors": [
+        "Rosa",
+        "Celeste",
+        "Menta",
+        "Lila"
+      ],
+      "sizes": [
+        "35-38",
+        "39-42"
+      ],
+      "image": "/products/pack-corto-limpio.jpg",
+      "photos": null,
+      "composition": "80% algodón, 18% poliamida, 2% elastano",
+      "description": "Caña corta, elástico suave y talón reforzado para el uso diario.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "mu-03",
+      "slug": "calcetin-largo-mujer",
+      "name": "Calcetín largo",
+      "audience": "mujer",
+      "group": "Calcetines",
+      "type": "Largos",
+      "kind": "sock",
+      "line": "termica",
+      "price": 4990,
+      "compareAt": 6490,
+      "lead": true,
+      "featured": false,
+      "colors": [
+        "Celeste",
+        "Rosa",
+        "Menta",
+        "Gris",
+        "Lila"
+      ],
+      "sizes": [
+        "35-38",
+        "39-42"
+      ],
+      "image": "/products/medias-largo.jpg",
+      "photos": null,
+      "composition": "70% algodón, 25% poliamida, 5% elastano",
+      "description": "Caña alta y tejido más cerrado. Acompaña el frío sin apretar la pantorrilla.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "mu-15",
+      "slug": "calcetin-alpino",
+      "name": "Calcetín alpino",
+      "audience": "mujer",
+      "group": "Calcetines",
+      "type": "Alpinos",
+      "kind": "sock",
+      "line": "esencial",
+      "price": 5990,
+      "compareAt": 7990,
+      "lead": true,
+      "featured": false,
+      "colors": [
+        "Esperanza rosa",
+        "Valiente gris",
+        "Luz blanca",
+        "Aurora mauve",
+        "Fortaleza charcoal",
+        "Vida blush"
+      ],
+      "sizes": [
+        "35-38",
+        "39-42"
+      ],
+      "image": "/products/alpino-rosa-b.jpg",
+      "photos": {
+        "Esperanza rosa": "/products/alpino-rosa-b.jpg",
+        "Valiente gris": "/products/alpino-gris-b.jpg",
+        "Luz blanca": "/products/alpino-blanca-b.jpg",
+        "Aurora mauve": "/products/alpino-mauve-b.jpg",
+        "Fortaleza charcoal": "/products/alpino-charcoal-b.jpg",
+        "Vida blush": "/products/alpino-blush-b.jpg"
+      },
+      "composition": "Tejido térmico de media caña",
+      "description": "Media caña con diseño alpino, elástico suave y talón reforzado.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "mu-05",
+      "slug": "panty-esencial",
+      "name": "Panty esencial",
+      "audience": "mujer",
+      "group": "Pantys",
+      "type": "Esenciales",
+      "kind": "tight",
+      "line": "esencial",
+      "price": 5990,
+      "compareAt": null,
+      "lead": false,
+      "featured": true,
+      "colors": [
+        "Negro",
+        "Nude"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/products/panty-r.jpg",
+      "photos": null,
+      "composition": "88% poliamida, 12% elastano · 20 denier",
+      "description": "Translúcida, cintura invisible y puntera reforzada. El básico de todos los días.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "mu-06",
+      "slug": "panty-diseno",
+      "name": "Panty diseño",
+      "audience": "mujer",
+      "group": "Pantys",
+      "type": "Diseño",
+      "kind": "tight",
+      "line": "esencial",
+      "price": 6990,
+      "compareAt": 8990,
+      "lead": false,
+      "featured": false,
+      "colors": [
+        "Negro",
+        "Nude",
+        "Café"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/products/panty-diseno-r.jpg",
+      "photos": null,
+      "composition": "85% poliamida, 15% elastano · 40 denier",
+      "description": "Más cubierta que la esencial, con un brillo quieto y costura plana.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "mu-07",
+      "slug": "panty-control",
+      "name": "Panty control",
+      "audience": "mujer",
+      "group": "Pantys",
+      "type": "Control",
+      "kind": "tight",
+      "line": "esencial",
+      "price": 8990,
+      "compareAt": null,
+      "lead": false,
+      "featured": false,
+      "colors": [
+        "Negro",
+        "Nude"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/products/shot-panty-control-w.jpg",
+      "photos": null,
+      "composition": "82% poliamida, 18% elastano · control medio",
+      "description": "Cintura alta que acompaña la cintura sin cortar. Control medio, no faja.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "mu-08",
+      "slug": "polera-esencial-mujer",
+      "name": "Polera esencial",
+      "audience": "mujer",
+      "group": "Tops",
+      "type": "Poleras",
+      "kind": "tee",
+      "line": "esencial",
+      "price": 12990,
+      "compareAt": null,
+      "lead": false,
+      "featured": true,
+      "colors": [
+        "Blanco",
+        "Negro",
+        "Gris"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/products/polera-r.jpg",
+      "photos": null,
+      "composition": "100% algodón peinado",
+      "description": "Cuello redondo, hombro limpio y largo que se puede usar por dentro o por fuera.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "mu-09",
+      "slug": "body-escote-v",
+      "name": "Body escote V",
+      "audience": "mujer",
+      "group": "Tops",
+      "type": "Bodys",
+      "kind": "body",
+      "line": "esencial",
+      "price": 16990,
+      "compareAt": null,
+      "lead": false,
+      "featured": false,
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Nude"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/products/shot-body-w.jpg",
+      "photos": null,
+      "composition": "92% algodón, 8% elastano",
+      "description": "Manga corta y escote en V. Broches suaves, pensado para quedar bajo la ropa.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "mu-10",
+      "slug": "peto-suave",
+      "name": "Peto suave",
+      "audience": "mujer",
+      "group": "Tops",
+      "type": "Petos",
+      "kind": "body",
+      "line": "deportiva",
+      "price": 14990,
+      "compareAt": 19990,
+      "lead": false,
+      "featured": false,
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Nude"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/products/peto-r.jpg",
+      "photos": null,
+      "composition": "80% poliamida, 20% elastano",
+      "description": "Soporte ligero, tirante ancho y espalda limpia. Para el día, no solo para el gym.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "mu-11",
+      "slug": "calza-esencial",
+      "name": "Calza esencial",
+      "audience": "mujer",
+      "group": "Calzas",
+      "type": "Esenciales",
+      "kind": "legging",
+      "line": "esencial",
+      "price": 14990,
+      "compareAt": null,
+      "lead": false,
+      "featured": true,
+      "colors": [
+        "Negro",
+        "Marino",
+        "Gris"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/products/calza-r.jpg",
+      "photos": null,
+      "composition": "76% algodón, 20% poliamida, 4% elastano",
+      "description": "Tiro alto y tela opaca que no transparenta. El largo llega al tobillo.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "mu-12",
+      "slug": "calza-deportiva",
+      "name": "Calza deportiva",
+      "audience": "mujer",
+      "group": "Calzas",
+      "type": "Deportivas",
+      "kind": "legging",
+      "line": "deportiva",
+      "price": 16990,
+      "compareAt": 21990,
+      "lead": false,
+      "featured": false,
+      "colors": [
+        "Negro",
+        "Verde",
+        "Gris"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/products/calza-sport-r.jpg",
+      "photos": null,
+      "composition": "72% poliamida, 28% elastano",
+      "description": "Compresión suave, bolsillo interior y secado rápido después de lavar.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "mu-13",
+      "slug": "calzon-algodon",
+      "name": "Calzón algodón",
+      "audience": "mujer",
+      "group": "Interior",
+      "type": "Calzones",
+      "kind": "brief",
+      "line": "esencial",
+      "price": 4990,
+      "compareAt": null,
+      "lead": false,
+      "featured": false,
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Nude",
+        "Rosa"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/products/calzon-r.jpg",
+      "photos": null,
+      "composition": "95% algodón, 5% elastano",
+      "description": "Corte clásico, elástico cubierto y algodón que respira.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "mu-14",
+      "slug": "pijama-algodon-mujer",
+      "name": "Pijama algodón",
+      "audience": "mujer",
+      "group": "Interior",
+      "type": "Pijamas",
+      "kind": "pajama",
+      "line": "esencial",
+      "price": 19990,
+      "compareAt": 26990,
+      "lead": false,
+      "featured": false,
+      "colors": [
+        "Blanco",
+        "Gris",
+        "Rosa"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/products/pijama-r.jpg",
+      "photos": null,
+      "composition": "100% algodón",
+      "description": "Camisa de manga corta y pantalón suelto. Costuras planas para dormir.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "ho-01",
+      "slug": "calcetin-corto-hombre",
+      "name": "Calcetín corto",
+      "audience": "hombre",
+      "group": "Calcetines",
+      "type": "Cortos",
+      "kind": "ankle",
+      "line": "esencial",
+      "price": 3990,
+      "compareAt": null,
+      "lead": false,
+      "featured": true,
+      "colors": [
+        "Negro",
+        "Gris",
+        "Blanco"
+      ],
+      "sizes": [
+        "35-38",
+        "39-42"
+      ],
+      "image": "/products/shot-corto-hombre-w.jpg",
+      "photos": null,
+      "composition": "80% algodón, 18% poliamida, 2% elastano",
+      "description": "Caña que no se baja y puntera reforzada. El par que se repite en el cajón.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "ho-02",
+      "slug": "calcetin-largo-hombre",
+      "name": "Calcetín largo",
+      "audience": "hombre",
+      "group": "Calcetines",
+      "type": "Largos",
+      "kind": "sock",
+      "line": "termica",
+      "price": 4990,
+      "compareAt": 6990,
+      "lead": false,
+      "featured": false,
+      "colors": [
+        "Negro",
+        "Marino",
+        "Gris"
+      ],
+      "sizes": [
+        "35-38",
+        "39-42"
+      ],
+      "image": "/products/shot-largo-hombre-w.jpg",
+      "photos": null,
+      "composition": "68% algodón, 28% poliamida, 4% elastano",
+      "description": "Caña a media pierna, tejido cerrado y elástico que no aprieta.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "ho-03",
+      "slug": "calcetin-deportivo-hombre",
+      "name": "Calcetín deportivo",
+      "audience": "hombre",
+      "group": "Calcetines",
+      "type": "Deportivos",
+      "kind": "ankle",
+      "line": "deportiva",
+      "price": 5490,
+      "compareAt": null,
+      "lead": false,
+      "featured": false,
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Azul"
+      ],
+      "sizes": [
+        "35-38",
+        "39-42"
+      ],
+      "image": "/products/shot-sport-hombre-w.jpg",
+      "photos": null,
+      "composition": "70% poliamida, 25% algodón, 5% elastano",
+      "description": "Canales de aire en el empeine y talón con más tela donde más se gasta.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "ho-04",
+      "slug": "boxer-algodon",
+      "name": "Bóxer algodón, 2 unidades",
+      "audience": "hombre",
+      "group": "Interior",
+      "type": "Bóxer",
+      "kind": "boxer",
+      "line": "esencial",
+      "price": 12990,
+      "compareAt": null,
+      "lead": false,
+      "featured": true,
+      "colors": [
+        "Negro",
+        "Gris",
+        "Azul"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "image": "/products/boxer-r.jpg",
+      "photos": null,
+      "composition": "95% algodón, 5% elastano",
+      "description": "Tiro medio, elástico cubierto y pernera que no se enrolla.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "ho-05",
+      "slug": "calzoncillo-largo",
+      "name": "Calzoncillo largo",
+      "audience": "hombre",
+      "group": "Interior",
+      "type": "Calzoncillo largo",
+      "kind": "legging",
+      "line": "termica",
+      "price": 9990,
+      "compareAt": 13990,
+      "lead": false,
+      "featured": false,
+      "colors": [
+        "Negro",
+        "Gris"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/products/largo-interior-r.jpg",
+      "photos": null,
+      "composition": "92% algodón, 8% elastano",
+      "description": "Primera capa larga, suave por dentro y lo bastante delgada para ir bajo el pantalón.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "ho-06",
+      "slug": "slip-clasico",
+      "name": "Slip clásico",
+      "audience": "hombre",
+      "group": "Interior",
+      "type": "Slip",
+      "kind": "brief",
+      "line": "esencial",
+      "price": 3990,
+      "compareAt": null,
+      "lead": false,
+      "featured": false,
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Gris"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/products/slip-r.jpg",
+      "photos": null,
+      "composition": "100% algodón",
+      "description": "Corte tradicional, cintura angosta y algodón que se lava sin perder forma.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "ho-07",
+      "slug": "camiseta-basica",
+      "name": "Camiseta básica",
+      "audience": "hombre",
+      "group": "Poleras",
+      "type": "Básicas",
+      "kind": "tee",
+      "line": "esencial",
+      "price": 9990,
+      "compareAt": 12990,
+      "lead": true,
+      "featured": true,
+      "colors": [
+        "Blanco",
+        "Negro",
+        "Gris melange",
+        "Azul marino",
+        "Verde militar",
+        "Beige",
+        "Burdeo",
+        "Café"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "image": "/products/franela-blanco-e.jpg",
+      "photos": {
+        "Blanco": "/products/franela-blanco-e.jpg",
+        "Negro": "/products/franela-negro-e.jpg",
+        "Gris melange": "/products/franela-gris-e.jpg",
+        "Azul marino": "/products/franela-marino-e.jpg",
+        "Verde militar": "/products/franela-verde-e.jpg",
+        "Beige": "/products/franela-beige-e.jpg",
+        "Burdeo": "/products/franela-burdeo-e.jpg",
+        "Café": "/products/franela-cafe-e.jpg"
+      },
+      "composition": "100% algodón",
+      "description": "Cuello redondo y manga que cae recta. Hecha para usarse sola.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "ho-10",
+      "slug": "calcetin-alpino-hombre",
+      "name": "Calcetín alpino",
+      "audience": "hombre",
+      "group": "Calcetines",
+      "type": "Alpinos",
+      "kind": "sock",
+      "line": "termica",
+      "price": 6990,
+      "compareAt": 8990,
+      "lead": true,
+      "featured": false,
+      "colors": [
+        "Lima",
+        "Naranja",
+        "Azul rey",
+        "Oliva",
+        "Burdeo",
+        "Rosa"
+      ],
+      "sizes": [
+        "39-45"
+      ],
+      "image": "/products/alpino-hombre-lima-h.jpg",
+      "photos": {
+        "Lima": "/products/alpino-hombre-lima-h.jpg",
+        "Naranja": "/products/alpino-hombre-naranja-h.jpg",
+        "Azul rey": "/products/alpino-hombre-azul-h.jpg",
+        "Oliva": "/products/alpino-hombre-oliva-h.jpg",
+        "Burdeo": "/products/alpino-hombre-burdeo-h.jpg",
+        "Rosa": "/products/alpino-hombre-rosa-h.jpg"
+      },
+      "composition": "Tejido térmico de media caña",
+      "description": "Media caña con franja de color, elástico suave y talón reforzado.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "ho-08",
+      "slug": "camiseta-polo",
+      "name": "Camiseta polo",
+      "audience": "hombre",
+      "group": "Poleras",
+      "type": "Polo",
+      "kind": "tee",
+      "line": "esencial",
+      "price": 12990,
+      "compareAt": null,
+      "lead": false,
+      "featured": true,
+      "colors": [
+        "Blanco",
+        "Marino",
+        "Negro"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/products/polo-r.jpg",
+      "photos": null,
+      "composition": "100% algodón piqué",
+      "description": "Cuello polo, tres botones y un piqué que no se deforma al segundo lavado.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "ho-09",
+      "slug": "polera-deportiva-hombre",
+      "name": "Polera deportiva",
+      "audience": "hombre",
+      "group": "Deportivo",
+      "type": "Poleras",
+      "kind": "tee",
+      "line": "deportiva",
+      "price": 11990,
+      "compareAt": 14990,
+      "lead": false,
+      "featured": true,
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Azul"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/products/sport-tee-r.jpg",
+      "photos": null,
+      "composition": "100% poliéster de secado rápido",
+      "description": "Liviana, con sisas amplias y un largo que se queda en su lugar al moverse.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "ho-12",
+      "slug": "short-deportivo",
+      "name": "Short deportivo",
+      "audience": "hombre",
+      "group": "Deportivo",
+      "type": "Shorts",
+      "kind": "short",
+      "line": "deportiva",
+      "price": 14990,
+      "compareAt": null,
+      "lead": false,
+      "featured": false,
+      "colors": [
+        "Negro",
+        "Gris",
+        "Azul"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "/products/short-r.jpg",
+      "photos": null,
+      "composition": "88% poliéster, 12% elastano",
+      "description": "Largo sobre la rodilla, cintura con cordón interno y bolsillo chico.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "in-01",
+      "slug": "calcetin-nina",
+      "name": "Calcetín niña, 3 pares",
+      "audience": "infantil",
+      "group": "Niñas",
+      "type": "Calcetines",
+      "kind": "ankle",
+      "line": "esencial",
+      "price": 6990,
+      "compareAt": null,
+      "lead": false,
+      "featured": false,
+      "colors": [
+        "Blanco",
+        "Rosa",
+        "Negro"
+      ],
+      "sizes": [
+        "21-24",
+        "25-28",
+        "29-32",
+        "33-36"
+      ],
+      "image": "/products/calcetin-nina-r.jpg",
+      "photos": null,
+      "composition": "80% algodón, 18% poliamida, 2% elastano",
+      "description": "Tres pares suaves, con elástico que no marca el tobillo.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "in-02",
+      "slug": "calza-nina",
+      "name": "Calza niña",
+      "audience": "infantil",
+      "group": "Niñas",
+      "type": "Calzas",
+      "kind": "legging",
+      "line": "esencial",
+      "price": 9990,
+      "compareAt": 12990,
+      "lead": false,
+      "featured": false,
+      "colors": [
+        "Negro",
+        "Marino",
+        "Rosa"
+      ],
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "image": "/products/calza-nina-r.jpg",
+      "photos": null,
+      "composition": "95% algodón, 5% elastano",
+      "description": "Opaca, cintura ancha y un largo que crece con un doblez.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "in-03",
+      "slug": "camiseta-nina",
+      "name": "Camiseta niña",
+      "audience": "infantil",
+      "group": "Niñas",
+      "type": "Camisetas",
+      "kind": "tee",
+      "line": "esencial",
+      "price": 7990,
+      "compareAt": null,
+      "lead": false,
+      "featured": true,
+      "colors": [
+        "Rosa",
+        "Blanco",
+        "Gris"
+      ],
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "image": "/products/camiseta-nina-r.jpg",
+      "photos": null,
+      "composition": "100% algodón",
+      "description": "Cuello suave y manga corta. Algodón que aguanta el lavado de la semana.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "in-04",
+      "slug": "calcetin-nino",
+      "name": "Calcetín niño, 3 pares",
+      "audience": "infantil",
+      "group": "Niños",
+      "type": "Calcetines",
+      "kind": "sock",
+      "line": "esencial",
+      "price": 6990,
+      "compareAt": null,
+      "lead": false,
+      "featured": false,
+      "colors": [
+        "Blanco",
+        "Azul",
+        "Negro"
+      ],
+      "sizes": [
+        "21-24",
+        "25-28",
+        "29-32",
+        "33-36"
+      ],
+      "image": "/products/shot-calcetin-nino-w.jpg",
+      "photos": null,
+      "composition": "80% algodón, 18% poliamida, 2% elastano",
+      "description": "Tres pares de caña media, con puntera y talón reforzados.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "in-05",
+      "slug": "boxer-nino",
+      "name": "Bóxer niño, 2 unidades",
+      "audience": "infantil",
+      "group": "Niños",
+      "type": "Bóxer",
+      "kind": "boxer",
+      "line": "esencial",
+      "price": 7990,
+      "compareAt": null,
+      "lead": false,
+      "featured": true,
+      "colors": [
+        "Azul",
+        "Gris",
+        "Negro"
+      ],
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "image": "/products/boxer-nino-r.jpg",
+      "photos": null,
+      "composition": "95% algodón, 5% elastano",
+      "description": "Cintura suave y pernera corta. Dos unidades para rotar en la semana.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "in-06",
+      "slug": "camiseta-nino",
+      "name": "Camiseta niño",
+      "audience": "infantil",
+      "group": "Niños",
+      "type": "Camisetas",
+      "kind": "tee",
+      "line": "esencial",
+      "price": 7990,
+      "compareAt": 9990,
+      "lead": false,
+      "featured": false,
+      "colors": [
+        "Blanco",
+        "Azul",
+        "Gris"
+      ],
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "image": "/products/camiseta-nino-r.jpg",
+      "photos": null,
+      "composition": "100% algodón",
+      "description": "Corte recto, cuello que no se estira y algodón grueso lo justo.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "in-07",
+      "slug": "body-bebe",
+      "name": "Body bebé, 3 unidades",
+      "audience": "infantil",
+      "group": "Bebés",
+      "type": "Bodys",
+      "kind": "body",
+      "line": "esencial",
+      "price": 14590,
+      "compareAt": null,
+      "lead": false,
+      "featured": true,
+      "colors": [
+        "Blanco",
+        "Gris",
+        "Nude"
+      ],
+      "sizes": [
+        "0-3 m",
+        "3-6 m",
+        "6-12 m"
+      ],
+      "image": "/products/body-bebe-r.jpg",
+      "photos": null,
+      "composition": "100% algodón",
+      "description": "Manga corta, broches en la entrepierna y cuello envelope para vestir sin tirar.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "in-08",
+      "slug": "calcetin-bebe",
+      "name": "Calcetín bebé, 2 pares",
+      "audience": "infantil",
+      "group": "Bebés",
+      "type": "Calcetines",
+      "kind": "ankle",
+      "line": "esencial",
+      "price": 4990,
+      "compareAt": null,
+      "lead": false,
+      "featured": false,
+      "colors": [
+        "Blanco",
+        "Nude",
+        "Gris"
+      ],
+      "sizes": [
+        "0-12 m",
+        "12-24 m"
+      ],
+      "image": "/products/calcetin-bebe-r.jpg",
+      "photos": null,
+      "composition": "85% algodón, 13% poliamida, 2% elastano",
+      "description": "Dos pares muy suaves, con elástico mínimo para no marcar.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "in-09",
+      "slug": "calceta-escolar",
+      "name": "Calceta escolar, 3 pares",
+      "audience": "infantil",
+      "group": "Escolar",
+      "type": "Calcetas",
+      "kind": "sock",
+      "line": "escolar",
+      "price": 8990,
+      "compareAt": null,
+      "lead": false,
+      "featured": true,
+      "colors": [
+        "Blanco",
+        "Marino",
+        "Negro"
+      ],
+      "sizes": [
+        "21-24",
+        "25-28",
+        "29-32",
+        "33-36"
+      ],
+      "image": "/products/calceta-r.jpg",
+      "photos": null,
+      "composition": "75% algodón, 22% poliamida, 3% elastano",
+      "description": "Caña larga que se mantiene en su lugar. Tres pares para la semana de colegio.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    },
+    {
+      "id": "in-10",
+      "slug": "ballerina-escolar",
+      "name": "Ballerina escolar",
+      "audience": "infantil",
+      "group": "Escolar",
+      "type": "Ballerinas",
+      "kind": "tight",
+      "line": "escolar",
+      "price": 8990,
+      "compareAt": null,
+      "lead": false,
+      "featured": false,
+      "colors": [
+        "Blanco",
+        "Marino",
+        "Negro"
+      ],
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "image": "/products/ballerina-r.jpg",
+      "photos": null,
+      "composition": "90% poliamida, 10% elastano",
+      "description": "Cubre hasta la cintura, opaca y con cintura ancha que no se enrolla.",
+      "care": "Lavar a 30 °C, del revés, con colores similares. No usar secadora."
+    }
+  ]
+}
