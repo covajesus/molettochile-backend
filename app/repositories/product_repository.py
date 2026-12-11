@@ -1,4 +1,5 @@
 import json
+from uuid import uuid4
 
 from sqlalchemy import select
 from sqlalchemy.orm import Session
@@ -16,6 +17,9 @@ class ProductRepository:
             stmt = stmt.where(Product.audience == audience)
         return list(self.session.scalars(stmt))
 
+    def list_all(self) -> list[Product]:
+        return list(self.session.scalars(select(Product)))
+
     def get_by_slug(self, slug: str) -> Product | None:
         return self.session.scalar(select(Product).where(Product.slug == slug))
 
@@ -26,6 +30,12 @@ class ProductRepository:
         self.session.add(product)
         self.session.flush()
         return product
+
+    def delete(self, product: Product) -> None:
+        for row in self.inventory_of(product.id):
+            self.session.delete(row)
+        self.session.delete(product)
+        self.session.flush()
 
     def inventory_of(self, product_id: str) -> list[InventoryItem]:
         return list(
@@ -40,6 +50,16 @@ class ProductRepository:
                 InventoryItem.color == color,
             )
         )
+
+    def ensure_inventory(self, product_id: str, colors: list[str], sizes: list[str], qty: int = 12) -> None:
+        for color in colors or ["Único"]:
+            for size in sizes or ["U"]:
+                existing = self.variant(product_id, size, color)
+                if existing:
+                    continue
+                self.session.add(
+                    InventoryItem(product_id=product_id, size=size, color=color, quantity=qty)
+                )
 
 
 def product_to_dict(product: Product, inventory: list[InventoryItem] | None = None) -> dict:
@@ -56,8 +76,8 @@ def product_to_dict(product: Product, inventory: list[InventoryItem] | None = No
         "compareAt": product.compare_at,
         "lead": product.lead,
         "featured": product.featured,
-        "colors": json.loads(product.colors),
-        "sizes": json.loads(product.sizes),
+        "colors": json.loads(product.colors or "[]"),
+        "sizes": json.loads(product.sizes or "[]"),
         "image": product.image,
         "photos": json.loads(product.photos) if product.photos else None,
         "composition": product.composition,
@@ -70,3 +90,7 @@ def product_to_dict(product: Product, inventory: list[InventoryItem] | None = No
             for item in (inventory or [])
         ],
     }
+
+
+def new_product_id() -> str:
+    return f"p-{uuid4().hex[:8]}"

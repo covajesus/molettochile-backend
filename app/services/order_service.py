@@ -44,11 +44,17 @@ class OrderService:
     def _to_dict(self, order: Order) -> dict:
         return {
             "id": order.id,
+            "reference": getattr(order, "reference", "") or "",
             "channel": order.channel,
             "status": order.status,
             "email": order.customer_email,
             "name": order.customer_name,
+            "phone": getattr(order, "customer_phone", "") or "",
+            "subtotal": getattr(order, "subtotal", 0) or 0,
+            "shipping": getattr(order, "shipping", 0) or 0,
             "total": order.total,
+            "paymentProvider": getattr(order, "payment_provider", "") or "",
+            "externalOrderId": getattr(order, "external_order_id", "") or "",
             "createdAt": order.created_at.isoformat() if order.created_at else None,
             "items": [
                 {

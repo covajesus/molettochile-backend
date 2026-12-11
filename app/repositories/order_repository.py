@@ -14,6 +14,11 @@ class OrderRepository:
     def get(self, order_id: int) -> Order | None:
         return self.session.get(Order, order_id)
 
+    def get_by_reference(self, reference: str) -> Order | None:
+        if not reference:
+            return None
+        return self.session.scalar(select(Order).where(Order.reference == reference))
+
     def save(self, order: Order) -> Order:
         self.session.add(order)
         self.session.flush()

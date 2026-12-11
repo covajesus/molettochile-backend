@@ -24,8 +24,19 @@ class InventoryService:
         variant.quantity = quantity
         return {"size": size, "color": color, "quantity": quantity}
 
+    def ensure_available(self, product_id: str, size: str, color: str, qty: int) -> None:
+        variant = self.products.variant(product_id, size, color)
+        if not variant or variant.quantity < qty:
+            raise InventoryError("not enough stock")
+
     def reserve(self, product_id: str, size: str, color: str, qty: int) -> None:
         variant = self.products.variant(product_id, size, color)
         if not variant or variant.quantity < qty:
             raise InventoryError("not enough stock")
         variant.quantity -= qty
+
+    def release(self, product_id: str, size: str, color: str, qty: int) -> None:
+        variant = self.products.variant(product_id, size, color)
+        if not variant:
+            raise KeyError("variant not found")
+        variant.quantity += qty

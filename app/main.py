@@ -1,19 +1,23 @@
 from contextlib import asynccontextmanager
+from pathlib import Path
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from sqlalchemy.orm import Session
+from fastapi.staticfiles import StaticFiles
 
 from app.api.v1 import api_router
 from app.core.config import settings
 from app.db.seed import seed_if_empty
 from app.db.session import SessionLocal, init_db
 
+UPLOAD_ROOT = Path(__file__).resolve().parents[1] / "uploads"
+
 
 def _lifespan_factory(seed: bool):
     @asynccontextmanager
     async def lifespan(_: FastAPI):
         init_db()
+        UPLOAD_ROOT.mkdir(parents=True, exist_ok=True)
         if seed:
             session = SessionLocal()
             try:
@@ -35,6 +39,8 @@ def create_app(seed: bool = True) -> FastAPI:
         allow_headers=["*"],
     )
     application.include_router(api_router, prefix="/api/v1")
+    UPLOAD_ROOT.mkdir(parents=True, exist_ok=True)
+    application.mount("/media/uploads", StaticFiles(directory=str(UPLOAD_ROOT)), name="uploads")
 
     @application.get("/health")
     def health():

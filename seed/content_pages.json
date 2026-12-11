@@ -1,0 +1,260 @@
+{
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "lede": "Compras, despachos, tallas, cambios y privacidad | Servicio al Cliente Moletto",
+    "sections": [
+      {
+        "id": "compras",
+        "topic": "Compras, Pagos y Promociones",
+        "items": [
+          {
+            "question": "¿Necesito registrarme para comprar en Moletto.cl?",
+            "answer": "No es obligatorio. Puedes comprar como invitado ingresando tus datos de contacto y envío, o crear una cuenta para guardar tus direcciones y revisar el historial de tus pedidos."
+          },
+          {
+            "question": "¿Qué medios de pago aceptan?",
+            "answer": "Aceptamos tarjetas de débito (Redcompra) y crédito (Visa, Mastercard, American Express, Diners) emitidas en Chile a través de Webpay Plus."
+          },
+          {
+            "question": "¿Cómo sé si mi pedido fue confirmado y cómo obtengo mi boleta?",
+            "answer": "Una vez aprobado el pago, recibirás un correo electrónico con la confirmación de tu compra y tu boleta electrónica adjunta. Si no lo ves, revisa tu bandeja de Spam o Promociones."
+          },
+          {
+            "question": "¿Cómo aplico un código de descuento y cuáles son sus condiciones?",
+            "answer": "Ingresa tu código en la casilla 'Código de descuento' antes de finalizar el pago. Los cupones y campañas son válidos por tiempo limitado, no son acumulables entre sí y no aplican sobre productos ya rebajados salvo que las bases de la campaña indiquen lo contrario."
+          },
+          {
+            "question": "¿Qué hago si tengo problemas para pagar o finalizar mi pedido?",
+            "answer": "Verifica que todos los campos obligatorios estén completos sin caracteres especiales, actualiza tu navegador o intenta desde otro dispositivo. Si el inconveniente persiste, contáctanos a [servicioalcliente@moletto.cl]."
+          }
+        ]
+      },
+      {
+        "id": "despachos",
+        "topic": "Despachos y Seguimiento",
+        "items": [
+          {
+            "question": "¿Cuánto demora en llegar mi pedido?",
+            "answer": "Los plazos estimados son de [2 a 3] días hábiles en la Región Metropolitana y de [3 a 5] días hábiles en otras regiones, contados desde la confirmación del pago."
+          },
+          {
+            "question": "¿Cómo hago seguimiento a mi despacho?",
+            "answer": "Cuando tu pedido salga de nuestra bodega, te enviaremos un correo con el número de seguimiento (tracking) y el enlace del courier para monitorear la entrega en tiempo real."
+          },
+          {
+            "question": "¿Qué ocurre si no había nadie en mi domicilio cuando pasó el courier?",
+            "answer": "El operador logístico realizará un segundo intento de entrega. Si nuevamente no se concreta, el pedido retornará a bodega y nuestro equipo te contactará para coordinar un reenvío."
+          }
+        ]
+      },
+      {
+        "id": "cambios",
+        "topic": "Tallas, Cambios, Devoluciones y Garantía",
+        "items": [
+          {
+            "question": "¿Cómo elijo mi talla correcta en pantys, calcetines o ropa interior?",
+            "answer": "En cada ficha de producto encontrarás nuestra 'Guía de Tallas' con referencias de medidas en centímetros, altura y peso para ayudarte a elegir el calce exacto."
+          },
+          {
+            "question": "¿Puedo cambiar o devolver ropa interior, pantys o calcetines?",
+            "answer": "Por razones de higiene y salud, las prendas de uso personal (calzones, bóxer, slips, colaless, pantys y calcetines) solo admiten cambio o retracto si su empaque original y sellos de seguridad están completamente cerrados e intactos. Una vez abiertos o probados, no tienen cambio ni devolución (salvo falla de fábrica)."
+          },
+          {
+            "question": "¿Cuál es el plazo para cambiar una camiseta, pijama o producto cerrado?",
+            "answer": "Tienes 10 días corridos para ejercer tu derecho a retracto online y hasta 30 días corridos para solicitar cambio voluntario de talla o color, siempre que la prenda esté sin uso, sin lavar y con sus etiquetas originales intactas."
+          },
+          {
+            "question": "¿Qué hago si me falta un artículo o recibí un producto con falla de fábrica?",
+            "answer": "Contáctanos de inmediato a [servicioalcliente@moletto.cl] o al WhatsApp [+56 9 XXXX XXXX] indicando tu número de pedido y adjuntando tu boleta y fotos del producto. Todos nuestros productos cuentan con 6 meses de Garantía Legal por defectos de fabricación."
+          }
+        ]
+      },
+      {
+        "id": "privacidad",
+        "topic": "Privacidad y Datos Personales",
+        "items": [
+          {
+            "question": "¿Para qué utilizan mis datos personales y cómo puedo eliminarlos?",
+            "answer": "Utilizamos tus datos exclusivamente para procesar tus compras, coordinar despachos, emitir tu boleta y atender solicitudes de postventa. Puedes solicitar el acceso, rectificación o eliminación de tus datos en cualquier momento escribiendo a [servicioalcliente@moletto.cl] conforme a la Ley N° 19.628."
+          }
+        ]
+      }
+    ]
+  },
+  "about": {
+    "title": "Quiénes somos",
+    "lede": "Moletto es una marca textil chilena de raíz italiana. Nacimos con el oficio de medias y calcetines, y con el tiempo nos convertimos en un nombre familiar en ropa interior, pijamas y primeras capas.",
+    "sections": [
+      {
+        "eyebrow": "Desde comienzos del siglo XX",
+        "headline": "Una historia hecha en Chile",
+        "lede": "Moletto es una marca textil chilena de raíz italiana. Nacimos con el oficio de medias y calcetines, y con el tiempo nos convertimos en un nombre familiar en ropa interior, pijamas y primeras capas.",
+        "heroImage": {
+          "w": 1180,
+          "h": 420
+        },
+        "intro": [
+          "Los hermanos Moletto llegaron desde Liguria y se instalaron en el comercio de Santiago. Primero en la paquetería y el menaje; después, en la manufactura de tejidos de punto.",
+          "En 1913–1923 tomó forma la Fábrica de Tejidos de Punto La Universal, en avenida Matucana: unas pocas máquinas, tintorería a mano y la ambición de producir en Chile medias y calcetines de calidad.",
+          "Década tras década, Moletto se consolidó como una de las marcas más tradicionales del vestuario diario en el país: calidad reconocible, presencia en tiendas y un catálogo que creció junto a las familias chilenas."
+        ],
+        "timelineTitle": "Nuestra línea de tiempo",
+        "timeline": [
+          {
+            "year": "1899–1906",
+            "title": "Llegan los Moletto",
+            "text": "Sebastián Moletto llega a Santiago y trabaja en La Casa Ligure. Pronto se suman sus hermanos Pablo y Nicolás; la familia italiana pone raíz en Chile.",
+            "image": {
+              "w": 560,
+              "h": 360
+            }
+          },
+          {
+            "year": "1913",
+            "title": "Casa Moletto",
+            "text": "Nace el almacén y paquetería Casa Moletto. En paralelo arranca la producción local de medias y calcetines con las primeras máquinas importadas.",
+            "image": {
+              "w": 560,
+              "h": 360
+            }
+          },
+          {
+            "year": "1923",
+            "title": "La Universal en Matucana",
+            "text": "Se consolida la Fábrica de Tejidos de Punto La Universal en avenida Matucana. El calcetín Moletto se vuelve un clásico del closet chileno.",
+            "image": {
+              "w": 560,
+              "h": 360
+            }
+          },
+          {
+            "year": "Décadas siguientes",
+            "title": "De calcetines a vestuario",
+            "text": "La marca amplía su mundo: pantys, ropa interior, pijamas, primeras capas y colecciones con licencias, siempre con el sello de comodidad y color.",
+            "image": {
+              "w": 560,
+              "h": 360
+            }
+          },
+          {
+            "year": "Hoy",
+            "title": "Moletto en tu día a día",
+            "text": "Seguimos en Chile con la misma idea de origen: prendas cercanas, bien hechas y pensadas para la vida real —ahora también en moletto.cl, con despacho a domicilio.",
+            "image": {
+              "w": 560,
+              "h": 360
+            }
+          }
+        ],
+        "stats": [
+          {
+            "value": "+100",
+            "label": "años de oficio textil en Chile"
+          },
+          {
+            "value": "Matucana",
+            "label": "cuna histórica de la fábrica en Santiago"
+          },
+          {
+            "value": "Chile",
+            "label": "marca familiar en el vestuario diario"
+          }
+        ],
+        "closingTitle": "Lo que nos define",
+        "closing": [
+          "Somos herencia italiana y orgullo chileno: empezamos con medias y calcetines, y hoy vestimos el día a día de hombres, mujeres, niños y niñas.",
+          "En Moletto creemos en la calidad que se siente, en colecciones con personalidad y en una atención clara —de la compra al despacho."
+        ],
+        "closingImage": {
+          "w": 1180,
+          "h": 380
+        }
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contacto",
+    "lede": "Estamos para ayudarte. Escríbenos o visita nuestra oficina.",
+    "sections": [
+      {
+        "name": "Oficina Moletto",
+        "address": "Av. Apoquindo 3000, Piso 8",
+        "city": "Las Condes, Santiago",
+        "country": "Chile",
+        "phone": "+56 2 2650 8800",
+        "phoneHref": "tel:+56226508800",
+        "email": "hola@moletto.cl",
+        "emailHref": "mailto:hola@moletto.cl",
+        "hours": "Lun a Vie · 9:00 – 18:00",
+        "mapEmbed": "https://maps.google.com/maps?q=Av.+Apoquindo+3000,+Las+Condes,+Santiago,+Chile&z=15&output=embed",
+        "mapLink": "https://www.google.com/maps/search/?api=1&query=Av.+Apoquindo+3000,+Las+Condes,+Santiago,+Chile"
+      }
+    ]
+  },
+  "stores": {
+    "title": "Stores",
+    "lede": "Visit us or shop online.",
+    "sections": [
+      {
+        "city": "Chevy Chase",
+        "place": "71 Pilgrim Avenue",
+        "hours": "Mon–Sat · 10:00–20:00"
+      },
+      {
+        "city": "Washington DC",
+        "place": "Downtown",
+        "hours": "Mon–Sat · 11:00–20:00"
+      },
+      {
+        "city": "Baltimore",
+        "place": "Harbor",
+        "hours": "Mon–Sat · 11:00–19:30"
+      }
+    ]
+  },
+  "storefront": {
+    "title": "Tienda",
+    "lede": "",
+    "sections": [
+      {
+        "topbar": "Envío a todo Chile | Cambios fáciles | Compra segura",
+        "campaign": {
+          "title": "El estilo evoluciona.",
+          "note": "Imagen editorial",
+          "cta": "Descubre la colección →",
+          "to": "/collection/temporada"
+        },
+        "socials": [
+          {
+            "id": "ig",
+            "label": "Instagram",
+            "href": "https://instagram.com/moletto",
+            "icon": "fa-brands fa-instagram",
+            "brand": "ig"
+          },
+          {
+            "id": "fb",
+            "label": "Facebook",
+            "href": "https://facebook.com/moletto",
+            "icon": "fa-brands fa-facebook-f",
+            "brand": "fb"
+          },
+          {
+            "id": "pin",
+            "label": "Pinterest",
+            "href": "https://pinterest.com/moletto",
+            "icon": "fa-brands fa-pinterest-p",
+            "brand": "pin"
+          },
+          {
+            "id": "yt",
+            "label": "YouTube",
+            "href": "https://youtube.com/@moletto",
+            "icon": "fa-brands fa-youtube",
+            "brand": "yt"
+          }
+        ]
+      }
+    ]
+  }
+}

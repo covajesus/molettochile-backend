@@ -11,10 +11,12 @@ class SettingPatch(BaseModel):
     title: str | None = None
     lede: str | None = None
     sections: list[dict] | None = Field(default=None)
+    value: str | bool | int | float | None = None
 
 
 @router.get("/settings")
 def list_settings(service: SettingsService = Depends(settings_service)):
+    service.ensure_store_defaults()
     return {"items": service.list_settings()}
 
 
